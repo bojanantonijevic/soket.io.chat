@@ -10,7 +10,7 @@
   "author": "Bojan Antonijevic",
   "license": "ISC",
   "dependencies": {
-    "express": "^4.16.4",
+    "express": "^4.22.1",
     "socket.io": "^2.2.0"
   },
   "devDependencies": {
